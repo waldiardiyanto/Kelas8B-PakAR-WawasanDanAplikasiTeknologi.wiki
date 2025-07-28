@@ -2,7 +2,7 @@ NAMA	: Waldi Ardiyanto
 NIM		: 2111310041
 Prodi		: Teknologi Informasi 8B
 UAS Wawasan dan Aplikasi Teknologi
-LINK : 
+LINK : https://github.com/waldiardiyanto/Kelas8B-PakAR-WawasanDanAplikasiTeknologi.git
 
 “PENGGUNAAN ARTIFICIAL INTELLIGENCE / AI PADA BIDANG TRANSPORTASI”
 
